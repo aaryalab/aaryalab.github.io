@@ -43,8 +43,8 @@
             <p class="eyebrow">Publications</p>
             <h1 style="font-size: clamp(2.1rem, 4.4vw, 3rem);">Papers, presentations &amp; patents</h1>
             <p class="lede" style="margin-bottom: 24px;">
-                A complete record of journal articles, conference presentations, book chapters, patents, and
-                invited talks. For citation counts and an author-level view, see the
+                Journal articles, conference presentations, book chapters, patents and invited talks.
+                For citation counts, see the
                 <a href="https://scholar.google.com/citations?user=MFKSQD4AAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar profile</a>.
             </p>
             <div class="entry-row" style="border-top: 1px solid var(--rule); padding-top: 22px;">
@@ -241,7 +241,7 @@
                     let venueLine = '<span class="venue">' + c.conference_name + '</span>';
                     if (c.location) venueLine += ', ' + c.location;
                     const dateStr = formatDateRange(c.start_date, c.end_date);
-                    if (dateStr) venueLine += ' \u2014 ' + dateStr;
+                    if (dateStr) venueLine += ', ' + dateStr;
                     item.appendChild(el('div', 'pub-meta', venueLine));
                     groupEl.appendChild(item);
                 });
@@ -262,7 +262,11 @@
                 entry.appendChild(el('div', 'entry-title', c.title));
                 const meta = el('div', 'entry-meta');
                 meta.appendChild(el('div', null, c.authors));
-                meta.appendChild(el('div', null, 'In: <em>' + c.host_publication + '</em>, ' + c.publisher + ', pp. ' + c.pages + ' (' + c.year + ')'));
+                let bookLine = 'In: <em>' + c.host_publication + '</em>';
+                if (c.publisher) bookLine += ', ' + c.publisher;
+                if (c.pages) bookLine += ', pp. ' + c.pages;
+                bookLine += ' (' + c.year + ')';
+                meta.appendChild(el('div', null, bookLine));
                 entry.appendChild(meta);
                 list.appendChild(entry);
             });
@@ -281,7 +285,7 @@
                 entry.appendChild(el('div', 'entry-title', p.title));
                 const meta = el('div', 'entry-meta');
                 meta.appendChild(el('div', null, p.inventors));
-                meta.appendChild(el('div', null, 'Patent no. ' + p.number + ' \u2014 ' + p.status + (p.granted ? ' (' + p.granted + ')' : '')));
+                meta.appendChild(el('div', null, 'Patent no. ' + p.number + (p.status ? ', ' + p.status : '') + (p.granted ? ' (' + p.granted + ')' : '')));
                 entry.appendChild(meta);
                 list.appendChild(entry);
             });
@@ -309,7 +313,7 @@
                 if (t.location) line += ', ' + t.location;
                 if (t.date) {
                     const d = new Date(t.date + 'T00:00:00');
-                    line += ' \u2014 ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear();
+                    line += ', ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear();
                 }
                 if (t.type) line += ' (' + t.type + ')';
                 meta.appendChild(el('div', null, line));
