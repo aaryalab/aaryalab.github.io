@@ -196,7 +196,10 @@
             const res = await fetch('data/publications.json');
             const pubs = await res.json();
             const list = document.getElementById('journalList');
-            const groups = groupByYear(pubs, p => p.year);
+            // Papers in press have no volume year yet, so they get their own group at the top
+            const inPress = pubs.filter(p => p.status);
+            const groups = groupByYear(pubs.filter(p => !p.status), p => p.year);
+            if (inPress.length) groups.unshift({ year: 'In press', items: inPress });
             groups.forEach(g => {
                 const groupEl = el('div', 'pub-year-group');
                 groupEl.appendChild(el('h3', 'pub-year', g.year));
@@ -209,11 +212,12 @@
                     item.appendChild(el('div', 'pub-meta', p.authors));
                     let venueLine = '<span class="venue">' + p.venue + '</span>';
                     if (p.status) {
-                        venueLine += ', ' + p.status + ' (' + p.year + ')';
+                        venueLine += ', ' + p.status.toLowerCase();
                     } else {
                         if (p.volume) venueLine += ', ' + p.volume + (p.issue ? '(' + p.issue + ')' : '');
                         if (p.pages) venueLine += ', ' + p.pages;
                         venueLine += ' (' + (p.month ? p.month + ' ' : '') + p.year + ')';
+                        if (p.online) venueLine += '. Available online ' + p.online;
                     }
                     item.appendChild(el('div', 'pub-meta', venueLine));
                     if (p.area) item.appendChild(el('span', 'pub-area', p.area));
