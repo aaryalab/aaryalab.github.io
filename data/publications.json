@@ -1,16 +1,41 @@
 [
   {
-  "year": 2026,
-  "title": "An ultra-low-cost enamel-resist patterning strategy for flexible electrochemical platforms on copper and aluminum foil substrates with carbon-interlayer engineering",
-  "venue": "Flexible and Printed Electronics",
-  "authors": "Aaryashree",
-  "volume": "11",
-  "issue": "3",
-  "pages": "035006",
-  "month": "September",
-  "links": {"doi": "https://doi.org/10.1088/2058-8585/ae8de4"},
-  "area": "Flexible Electronics"
-},
+    "year": 2027,
+    "title": "A proposed binder-gated transduction model in molecularly imprinted carbon paste electrodes for reagentless vancomycin monitoring in biological matrices",
+    "venue": "Talanta",
+    "authors": "Aaryashree, Aoi Hirata",
+    "volume": "315",
+    "pages": "131002",
+    "links": {
+      "doi": "https://doi.org/10.1016/j.talanta.2026.131002"
+    },
+    "area": "Electrochemical Sensors"
+  },
+  {
+    "year": 2026,
+    "title": "Computational Model of a Charge-Integrating Carbon/ZnO Memristor with Tunable Retention for Neuromorphic Dopamine Sensing",
+    "venue": "IEEE Sensors Journal",
+    "authors": "Aaryashree, Arti Devi",
+    "status": "In press",
+    "links": {
+      "doi": "https://doi.org/10.1109/JSEN.2026.3763743"
+    },
+    "area": "Memristive Devices"
+  },
+  {
+    "year": 2026,
+    "title": "An ultra-low-cost enamel-resist patterning strategy for flexible electrochemical platforms on copper and aluminum foil substrates with carbon-interlayer engineering",
+    "venue": "Flexible and Printed Electronics",
+    "authors": "Aaryashree",
+    "volume": "11",
+    "issue": "3",
+    "pages": "035006",
+    "month": "July",
+    "links": {
+      "doi": "https://doi.org/10.1088/2058-8585/ae8de4"
+    },
+    "area": "Printed Electronics"
+  },
   {
     "year": 2026,
     "title": "Integrating machine learning with electrochemical sensors for intelligent food safety monitoring",
@@ -20,7 +45,9 @@
     "issue": "1",
     "pages": "100105",
     "month": "June",
-    "links": {"doi": "https://doi.org/10.1016/j.aichem.2025.100105"},
+    "links": {
+      "doi": "https://doi.org/10.1016/j.aichem.2025.100105"
+    },
     "area": "Food Safety Sensors"
   },
   {
@@ -32,7 +59,9 @@
     "issue": "3",
     "pages": "38",
     "month": "July",
-    "links": {"doi": "https://doi.org/10.3390/microplastics4030038"},
+    "links": {
+      "doi": "https://doi.org/10.3390/microplastics4030038"
+    },
     "area": "Environmental Sensors"
   },
   {
@@ -44,7 +73,9 @@
     "issue": "5",
     "pages": "968-984",
     "month": "May",
-    "links": {"doi": "https://doi.org/10.1364/OPTCON.555904"},
+    "links": {
+      "doi": "https://doi.org/10.1364/OPTCON.555904"
+    },
     "area": "Optical Sensing"
   },
   {
@@ -55,7 +86,9 @@
     "volume": "23",
     "pages": "3271",
     "month": "March",
-    "links": {"doi": "https://doi.org/10.3390/s23063271"},
+    "links": {
+      "doi": "https://doi.org/10.3390/s23063271"
+    },
     "area": "Biosensors"
   },
   {
@@ -67,7 +100,9 @@
     "issue": "8",
     "pages": "2456",
     "month": "April",
-    "links": {"doi": "https://doi.org/10.3390/molecules27082456"},
+    "links": {
+      "doi": "https://doi.org/10.3390/molecules27082456"
+    },
     "area": "Biosensors"
   },
   {
@@ -75,7 +110,9 @@
     "title": "Recent advances in 2D black phosphorus-based materials for gas sensing applications",
     "venue": "Journal of Materials Chemistry C",
     "authors": "Aaryashree, Shinde P., Kumar A., Late D. J., Rout C. S.",
-    "links": {"doi": "https://doi.org/10.1039/d0tc05565d"},
+    "links": {
+      "doi": "https://doi.org/10.1039/d0tc05565d"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -86,7 +123,9 @@
     "volume": "12",
     "issue": "1",
     "month": "Feb",
-    "links": {"doi": "https://doi.org/10.1007/s12274-021-3330-8"},
+    "links": {
+      "doi": "https://doi.org/10.1007/s12274-021-3330-8"
+    },
     "area": "Wearable Sensors"
   },
   {
@@ -97,7 +136,9 @@
     "volume": "20",
     "pages": "5847",
     "month": "October",
-    "links": {"doi": "https://doi.org/10.3390/s20205847"},
+    "links": {
+      "doi": "https://doi.org/10.3390/s20205847"
+    },
     "area": "Biosensors"
   },
   {
@@ -105,10 +146,12 @@
     "title": "Mesoporous Tyrosine Functionalized BTC-ZnO Composite for Highly Selective Capacitive CO Sensor",
     "venue": "IEEE Sensors Journal",
     "authors": "Aaryashree, B. Mandal, A. Biswas, R. Bhardwaj, A. Agarwal, A. K. Das, S. Mukherjee",
-    "volume": "1",
+    "volume": "21",
     "issue": "3",
     "pages": "2610-2617",
-    "links": {"doi": "https://doi.org/10.1109/JSEN.2020.3027786"},
+    "links": {
+      "doi": "https://doi.org/10.1109/JSEN.2020.3027786"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -120,7 +163,9 @@
     "issue": "13",
     "pages": "7307-7316",
     "month": "March",
-    "links": {"doi": "https://doi.org/10.1021/acs.jpcc.0c01044"},
+    "links": {
+      "doi": "https://doi.org/10.1021/acs.jpcc.0c01044"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -131,7 +176,9 @@
     "volume": "109",
     "pages": "281-290",
     "month": "January",
-    "links": {"doi": "https://doi.org/10.1016/j.materresbull.2018.09.041"},
+    "links": {
+      "doi": "https://doi.org/10.1016/j.materresbull.2018.09.041"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -143,7 +190,9 @@
     "issue": "8",
     "pages": "2847-2854",
     "month": "December",
-    "links": {"doi": "https://doi.org/10.1109/JSEN.2018.2890092"},
+    "links": {
+      "doi": "https://doi.org/10.1109/JSEN.2018.2890092"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -155,7 +204,9 @@
     "issue": "12",
     "pages": "6912-6921",
     "month": "November",
-    "links": {"doi": "https://doi.org/10.1021/acsanm.8b01731"},
+    "links": {
+      "doi": "https://doi.org/10.1021/acsanm.8b01731"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -166,7 +217,9 @@
     "volume": "174",
     "pages": "35-44",
     "month": "September",
-    "links": {"doi": "https://doi.org/10.1016/j.solener.2018.08.074"},
+    "links": {
+      "doi": "https://doi.org/10.1016/j.solener.2018.08.074"
+    },
     "area": "Solar Cells"
   },
   {
@@ -178,7 +231,9 @@
     "issue": "7",
     "pages": "2659-2666",
     "month": "April",
-    "links": {"doi": "https://doi.org/10.1109/JSEN.2018.2803682"},
+    "links": {
+      "doi": "https://doi.org/10.1109/JSEN.2018.2803682"
+    },
     "area": "Gas Sensors"
   },
   {
@@ -190,7 +245,9 @@
     "issue": "26",
     "pages": "14037-14044",
     "month": "June",
-    "links": {"doi": "https://doi.org/10.1021/acs.jpcc.7b04219"},
+    "links": {
+      "doi": "https://doi.org/10.1021/acs.jpcc.7b04219"
+    },
     "area": "Optoelectronics"
   },
   {
@@ -201,7 +258,9 @@
     "volume": "121",
     "pages": "225306",
     "month": "June",
-    "links": {"doi": "https://doi.org/10.1063/1.4985246"},
+    "links": {
+      "doi": "https://doi.org/10.1063/1.4985246"
+    },
     "area": "Optoelectronics"
   },
   {
@@ -213,7 +272,9 @@
     "issue": "10",
     "pages": "103903",
     "month": "March",
-    "links": {"doi": " https://doi.org/10.1063/1.4978269"},
+    "links": {
+      "doi": "https://doi.org/10.1063/1.4978269"
+    },
     "area": "Solar Cells"
   },
   {
@@ -225,7 +286,9 @@
     "issue": "7",
     "pages": "1503-1509",
     "month": "May",
-    "links": {"doi": "https://doi.org/10.1002/slct.201600149"},
+    "links": {
+      "doi": "https://doi.org/10.1002/slct.201600149"
+    },
     "area": "Optoelectronics"
   },
   {
@@ -237,7 +300,9 @@
     "issue": "3",
     "pages": "329-337",
     "month": "March",
-    "links": {"doi": "https://doi.org/10.1002/cplu.201500402"},
+    "links": {
+      "doi": "https://doi.org/10.1002/cplu.201500402"
+    },
     "area": "Optoelectronics"
   },
   {
@@ -248,7 +313,9 @@
     "volume": "139",
     "pages": "1-12",
     "month": "September",
-    "links": {"doi": "https://doi.org/10.1016/j.solener.2016.09.016"},
+    "links": {
+      "doi": "https://doi.org/10.1016/j.solener.2016.09.016"
+    },
     "area": "Solar Cells"
   },
   {
@@ -259,7 +326,9 @@
     "volume": "6",
     "pages": "26216-26226",
     "month": "March",
-    "links": {"doi": "https://doi.org/10.1039/C5RA25575A"},
+    "links": {
+      "doi": "https://doi.org/10.1039/C5RA25575A"
+    },
     "area": "Solar Cells"
   }
 ]
