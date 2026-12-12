@@ -48,7 +48,7 @@
             </p>
             <div class="stat-row">
                 <div>
-                    <div class="stat-number">24</div>
+                    <div class="stat-number" id="statJournals">24</div>
                     <div class="stat-label">Journal Publications</div>
                 </div>
                 <div>
@@ -150,13 +150,6 @@
             <div class="grid-2">
                 <div>
                     <p class="eyebrow">About the Lab</p>
-                    <h2 style="font-family: var(--font-display); font-weight:600; font-size: clamp(1.7rem, 3vw, 2.35rem); color: var(--navy-deep); margin: 0 0 18px; line-height:1.25;">
-                        Flexible and printed electronics at SIT
-                    </h2>
-                    <p style="color: var(--ink-soft); line-height:1.8; margin: 0 0 16px;">
-                        AESD Lab studies flexible and printed electronic devices. Current research covers printing
-                        and patterning methods, printed conductors and interconnects, and memristive devices.
-                    </p>
                     <p style="color: var(--ink-soft); line-height:1.8; margin: 0;">
                         The lab is based in the College of Engineering at Shibaura Institute of Technology. It is
                         closely connected with the Innovative Global Program, where research feeds directly into
@@ -185,7 +178,7 @@
                 <p>Earlier research is listed on the <a href="research.html">Research</a> page.</p>
             </div>
             <div class="grid-2">
-                <!-- Flexible and printed fabrication -->
+                <!-- Printing and patterning methods -->
                 <div class="tile">
                     <div class="pillar-image-wrapper" style="margin-bottom: 16px; overflow: hidden; border: 1px solid var(--rule); border-radius: 2px; background: #fff;">
                         <img src="images/lopec2026.jpg" alt="Screen-printed enamel resist fabrication workflow" style="width: 100%; height: 180px; object-fit: contain; padding: 6px;">
@@ -304,5 +297,18 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script>
+    // Journal count, read from data/publications.json (papers marked "status", e.g. in press, are not counted)
+    (async function () {
+        try {
+            const res = await fetch('data/publications.json', { cache: 'no-cache' });
+            const pubs = await res.json();
+            const published = pubs.filter(p => !p.status).length;
+            document.getElementById('statJournals').textContent = published;
+        } catch (err) {
+            console.error('Could not update journal count', err);
+        }
+    })();
+    </script>
 </body>
 </html>
