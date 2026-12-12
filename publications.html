@@ -208,9 +208,13 @@
                     item.appendChild(el('div', 'pub-title', titleHtml));
                     item.appendChild(el('div', 'pub-meta', p.authors));
                     let venueLine = '<span class="venue">' + p.venue + '</span>';
-                    if (p.volume) venueLine += ', ' + p.volume + (p.issue ? '(' + p.issue + ')' : '');
-                    if (p.pages) venueLine += ', ' + p.pages;
-                    venueLine += ' (' + (p.month ? p.month + ' ' : '') + p.year + ')';
+                    if (p.status) {
+                        venueLine += ', ' + p.status + ' (' + p.year + ')';
+                    } else {
+                        if (p.volume) venueLine += ', ' + p.volume + (p.issue ? '(' + p.issue + ')' : '');
+                        if (p.pages) venueLine += ', ' + p.pages;
+                        venueLine += ' (' + (p.month ? p.month + ' ' : '') + p.year + ')';
+                    }
                     item.appendChild(el('div', 'pub-meta', venueLine));
                     if (p.area) item.appendChild(el('span', 'pub-area', p.area));
                     groupEl.appendChild(item);
