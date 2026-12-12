@@ -746,7 +746,7 @@ a { color: var(--navy); }
 
   .nav-toggle { display: inline-flex; }
 
-  .site-header { position: static; }
+  .site-header { position: relative; }
 }
 
 @media (max-width: 520px) {
